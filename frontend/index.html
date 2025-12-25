@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Bitirme Projesi - Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <script>
+    // Set API base URL for all API calls
+    window.API_BASE_URL = '';
+  </script>
+  <link rel="stylesheet" href="./style.css?v=2">
+  <script type="module" src="./main.js?v=2"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header id="app-header" class="app-header hidden">
+      <div class="brand">Bitirme Projesi</div>
+      <nav class="main-nav">
+        <button class="nav-link" data-page="dashboard">Dashboard</button>
+        <button class="nav-link" data-page="orders">Siparis Giris</button>
+        <button class="nav-link" data-page="weekly">Haftalik Toplamlar</button>
+        <button class="nav-link" data-page="products">Urun Yonetimi</button>
+        <button class="nav-link" data-page="customers">Musteri Yonetimi</button>
+        <button class="nav-link" data-page="pricing">Fiyatlandirma</button>
+        <button class="nav-link" data-page="billing">Faturalama</button>
+        <button class="nav-link" data-page="profit">Kar Analizi</button>
+      </nav>
+      <div class="header-actions">
+        <button id="logout-btn" class="ghost-btn" type="button">Cikis</button>
+      </div>
+    </header>
+
+    <main id="main-content" class="main-content"></main>
+  </div>
+</body>
+</html>
